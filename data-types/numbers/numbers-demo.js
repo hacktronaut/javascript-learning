@@ -4,7 +4,7 @@ console.log(billion); // 1000000000
 
 let billion2 = 1e9;  // 1 billion, literally: 1 and 9 zeroes
 
-console.log( 7.3e9 );  // 7.3 billions (same as 7300000000 or 7_300_000_000)
+console.log(7.3e9);  // 7.3 billions (same as 7300000000 or 7_300_000_000)
 
 let mcs = 0.000_001; // microsecond
 
@@ -18,7 +18,7 @@ let mcs2 = 1e-6; // five zeroes to the left from 1
 console.log(mcs2); // 0.000001
 
 console.log(0xff);
-console.log( 0xFF ); // 255 (the same, case doesn't matter)
+console.log(0xFF); // 255 (the same, case doesn't matter)
 
 let a = 0b11111111;
 let b = 0o377;
@@ -69,3 +69,6 @@ console.log(parseFloat('12'));
 console.log(parseFloat('a12'));
 
 console.log(Math.random().toFixed(1) * 10); // Generates a random number between 0 and 1, and formats it to 2 decimal places.
+
+
+typeof (null)
